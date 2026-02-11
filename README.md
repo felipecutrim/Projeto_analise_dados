@@ -24,4 +24,5 @@ O projeto foi desenvolvido para responder a perguntas de negócio sobre performa
 4. Importe os dados da pasta `data/processed` para o Power BI seguindo o guia em `powerbi/dashboard_guide.md`.
 
 ## Autor
-[Seu Nome/Contato]
+Felipe Cutrim 
+Linkedin : www.linkedin.com/in/felipe-henrique-cutrim-barbosa-561450217
